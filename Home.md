@@ -1,5 +1,9 @@
-test home page
+# Raytracer Wiki
+Test home page explaining the purpose and contents of the wiki.
 
-[[Contribute|Contribute]]
+## Contents
+* [[Contributing guide|Contributing guide]]
+* [[Product requirements|Product requirements]]
+* [[Usage documentation|Usage docs]]
 
-[See the README](../blob/master/README.md)
+For an overview of the repository contents, [see the README](../blob/master/README.md)

@@ -1,6 +1,3 @@
-# Product requirements
+# Code requirements
 
-## Code requirements
-
-## User experience requirements
-
+# User experience requirements
